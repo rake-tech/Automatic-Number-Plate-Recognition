@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# VS Code
+.vscode/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Generated OCR Images
+cropped_plate.jpg
+processed_plate.jpg
+result.jpg
+
+# Temporary outputs
+*.log
+*.tmp
+
+# Videos (optional)
+# Uncomment if you don't want sample videos on GitHub
+# *.mp4
+# *.avi
+# *.mov
+
+# YOLO training outputs
+runs/detect/train*/
+runs/detect/exp*/
+runs/detect
+# Dataset
+yolo_dataset/
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# Mac
+.DS_Store
